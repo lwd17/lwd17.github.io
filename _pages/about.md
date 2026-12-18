@@ -22,6 +22,7 @@ Going forward, I will be actively focusing on **model reasoning** and **multi-ag
 
 # 🔥 News
 
+- **[Dec 2026]** Three papers have been accepted by **ICLR 2027**, including two first-author papers! See you in San Francisco!
 - **[Sep 2026]** Two first-author papers have been accepted by **NeurIPS 2026**! See you in Sydney!
 - **[Aug 2026]** Our paper **From Harm to Help: Turning Reasoning In-Context Demos into Assets for Reasoning LMs** has been accepted by **EMNLP 2026 Findings**!
 - **[May 2026]** Our paper **Strategy Executability in Mathematical Reasoning: Leveraging Human-Model Differences for Effective Guidance** has been accepted by **ICML 2026**! See you in Seoul!
@@ -34,42 +35,56 @@ Going forward, I will be actively focusing on **model reasoning** and **multi-ag
 
 # 📝 Publications
 
-[1] **Confidence-Calibrated Inference Expansion for Evaluator-Guided Test-Time Reasoning**  
-**Weida Liang**, Kenji Kawaguchi  
-*NeurIPS 2026*
+[1] **RMPO: Replay-Measured Turn-Level Credit for LLM Agent Training**  
+**Weida Liang**, Qisheng Hu, Kenji Kawaguchi, Wenya Wang  
+*ICLR 2027*
 
-[2] **Bayesian Test-Time Inference of Task-Aligned Similarity from Weak Interactive Feedback**  
-**Weida Liang**, Kenji Kawaguchi  
-*NeurIPS 2026*
+[2] **Who Else Should See It? Group-Aware Evidence Routing for Multi-Agent LLMs**  
+**Weida Liang**, Yiming Li, Hang Chen, Qisheng Hu, Haozhen Zhang, Qingyuan Liu, Celine Guo, Wenya Wang  
+*ICLR 2027*
 
-[3] **Strategy Executability in Mathematical Reasoning: Leveraging Human-Model Differences for Effective Guidance**  
+[3] **Not All Experience Transfers: Toward Boundary-Aware Self-Evolution in Task Streams**  
+Qingyuan Liu, Haozhen Zhang, Jianzhu Bao, **Weida Liang**, Zi Pong Lim, Wenya Wang  
+*ICLR 2027*
+
+[4] **Confidence-Calibrated Inference Expansion for Evaluator-Guided Test-Time Reasoning**  
+**Weida Liang**, Kenji Kawaguchi  
+*NeurIPS 2026*  
+[[PDF]](https://arxiv.org/pdf/2610.18656)
+
+[5] **Bayesian Test-Time Inference of Task-Aligned Similarity from Weak Interactive Feedback**  
+**Weida Liang**, Kenji Kawaguchi  
+*NeurIPS 2026*  
+[[PDF]](https://arxiv.org/pdf/2610.20836)
+
+[6] **Strategy Executability in Mathematical Reasoning: Leveraging Human-Model Differences for Effective Guidance**  
 **Weida Liang**, Yiyou Sun, Shuyuan Nan, Chuang Li, Dawn Song, Kenji Kawaguchi  
 *ICML 2026*  
 [[PDF]](https://arxiv.org/pdf/2602.22583)
 
-[4] **CARE: Contextual Adaptation of Recommenders for LLM-based Conversational Recommendation**
-Chuang Li, **Weida Liang**, Yang Deng, Hengchang Hu, See-Kiong Ng, Min-Yen Kan, Haizhou Li
-*ECIR 2026*
+[7] **CARE: Contextual Adaptation of Recommenders for LLM-based Conversational Recommendation**  
+Chuang Li, **Weida Liang**, Yang Deng, Hengchang Hu, See-Kiong Ng, Min-Yen Kan, Haizhou Li  
+*ECIR 2026*  
 [[PDF]](https://arxiv.org/pdf/2508.13889)
 
-[5] **From Harm to Help: Turning Reasoning In-Context Demos into Assets for Reasoning LMs**
-**Weida Liang**\*, Haonan Wang\*, Zihang Fu\*, Nie Zheng, Yifan Zhang, Yao Tong, Tongyao Zhu, Hao Jiang, Chuang Li, Jiaying Wu, Kenji Kawaguchi
-*EMNLP 2026 Findings*
+[8] **From Harm to Help: Turning Reasoning In-Context Demos into Assets for Reasoning LMs**  
+**Weida Liang**\*, Haonan Wang\*, Zihang Fu\*, Nie Zheng, Yifan Zhang, Yao Tong, Tongyao Zhu, Hao Jiang, Chuang Li, Jiaying Wu, Kenji Kawaguchi  
+*EMNLP 2026 Findings*  
 [[PDF]](https://arxiv.org/pdf/2509.23196)
 
-[6] **PromptArmor: Simple yet Effective Prompt Injection Defenses**
-Tianneng Shi, Kaijie Zhu, Zhun Wang, Yuqi Jia, Will Cai, **Weida Liang**, Haonan Wang, Hend Alzahrani, etc.
-*arXiv 2025*
+[9] **PromptArmor: Simple yet Effective Prompt Injection Defenses**  
+Tianneng Shi, Kaijie Zhu, Zhun Wang, Yuqi Jia, Will Cai, **Weida Liang**, Haonan Wang, Hend Alzahrani, etc.  
+*arXiv 2025*  
 [[PDF]](https://arxiv.org/pdf/2507.15219)
 
-[7] **ICPR 2022 Challenge on Multi-Modal Subtitle Recognition**
-Shan Huang, Shen Huang, Li Lu, Pengfei Hu, Lijuan Wang, Xiang Wang\*, Jian Kang, **Weida Liang**, etc.
-*ICPR 2022*
+[10] **ICPR 2022 Challenge on Multi-Modal Subtitle Recognition**  
+Shan Huang, Shen Huang, Li Lu, Pengfei Hu, Lijuan Wang, Xiang Wang\*, Jian Kang, **Weida Liang**, etc.  
+*ICPR 2022*  
 [[Project Page]](https://icprmsr.github.io/)
 
-[8] **Enhanced Exemplar Autoencoder with Cycle Consistency Loss in Any-to-One Voice Conversion**
-**Weida Liang**, Lantian Li, Wenqiang Du, Dong Wang
-*arXiv 2022*
+[11] **Enhanced Exemplar Autoencoder with Cycle Consistency Loss in Any-to-One Voice Conversion**  
+**Weida Liang**, Lantian Li, Wenqiang Du, Dong Wang  
+*arXiv 2022*  
 [[PDF]](https://arxiv.org/pdf/2204.03847.pdf) [[Code]](https://gitlab.com/lwd17/enhanced_examplar_ae/-/tree/main/) [[Project Page]](http://166.111.134.19:7777/liangwd/cycle/)
 
 ---
